@@ -19,9 +19,11 @@ No installs, no accounts, no internet. It runs in a terminal and keeps your data
 Built with: 
 C++17 · Object-Oriented Design (`Expense`, `ExpenseManager`) · STL (`vector`, `map`) · File Handling
 
-Run it:
+## Run it
+```
 g++ -std=c++17 -o spendwise spendwise.cpp
 ./spendwise
+```
 
 What I learned:
 Designing classes, handling messy user input safely, and building something I could genuinely use for planning.
